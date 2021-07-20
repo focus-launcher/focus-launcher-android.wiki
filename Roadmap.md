@@ -1,5 +1,5 @@
 ### 0. Get app on Play Store
-Since Siempo was officially removed from the Play Store, rebrand and publish the app so others can use it. This will help attract contributors and give others the change to get immediate value from us while we make below changes.
+Since Siempo was officially removed from the Play Store, rebrand and publish the app so others can use it. This will help attract contributors and give others the chance to get immediate value from us while we make below changes.
 
 ### 1. Improved onboarding experience
 Make it much easier / slicker to set up Focus Launcher, with ready-to-go standard profiles and a step-by-step onboarding process
