@@ -11,9 +11,10 @@ Make it quick & easy for users to give us direct feedback from the app - particu
 Very minimal user analytics to figure out what is causing users problems or triggering them to uninstall the app; data will be retained for a very shot period of time and never used for ads
 
 ### 4. UI/UX redesign
-Overhaul of the UI/UX of Focus Launcher to ensure it feels slick and not 'clunky' - this is particularly important for new users who do not yet see the full value of the app. A few ideas for starters:
-- customize or redesign primary color
-- simplify menu designs and settings toggles
+Overhaul of the UI/UX of Focus Launcher to ensure it feels slick and not 'clunky' - this is particularly important for new users who do not yet see the full value of the app.
+
+Have an idea for how to make Focus Launcher more modern, intuitive? Let us know in the [redesign-ideas](https://discord.gg/BQNT2xnnuc) Discord channel
+
 
 ### 5. Browser interactions
 Browsers can be positive and negative apps; we should provide features that allow users to block time-wasting sites much like they can do with apps
