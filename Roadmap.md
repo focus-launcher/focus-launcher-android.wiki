@@ -30,3 +30,4 @@ Everything else has focused on removing things from the phone, but nudges and in
 ### 9 Misc
 Translation 
 - Portuguese: Felipe Alves
+- French Jean-Christophe [from Discord]
