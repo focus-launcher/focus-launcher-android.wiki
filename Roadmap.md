@@ -13,8 +13,7 @@ Translation
 - French Jean-Christophe [from Discord]
 
 # Oct-Dec 2021
-- [ ] Redesign
-- Finalize designs and implement into the code
+- [ ] [Redesign](https://github.com/focus-launcher/focus-launcher-android/issues/41)
 
 # Sept 2021
 - [ ] Stabilize Infrastructure
