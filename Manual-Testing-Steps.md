@@ -9,3 +9,7 @@ Verify app does these things before approving code changes:
 - go through onboarding
 - reduce app usage
 - double tap to sleep and go into Do Not Disturb
+- disable & re-enable:
+    - icon labels
+    - intention
+    - notification bar
