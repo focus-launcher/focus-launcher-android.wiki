@@ -2,6 +2,9 @@
 Batch notification improvement
 - The batch notifications feature (AKA Tempo) has always been clunky & buggy. Redesign them according to Android's latest notification API updates and make them more reliable 
 
+Infrastructure improvemtns
+- Convert Codebase to Kotlin
+
 Nudges & interventions
 - Everything else has focused on removing things from the phone, but nudges and interventions could be a simple first step in using your phone as a tool that helps you do the things you want to do
 
@@ -16,11 +19,10 @@ Translation
 - [ ] [Redesign](https://github.com/focus-launcher/focus-launcher-android/issues/41)
 
 # Sept 2021
-- [ ] Stabilize Infrastructure
+- [x] Stabilize Infrastructure
 - Analytics
-- Convert Codebase to Kotlin
 
-- [ ] Redesign Prep
+- [x] Redesign Prep
 - Overhaul of the UI/UX of Focus Launcher to ensure it feels slick and not 'clunky' - this is particularly important for new users who do not yet see the full value of the app.
 - Improve on-boarding, UX/UI
 - Create team of devs & designers and create new design vision
