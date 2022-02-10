@@ -15,7 +15,7 @@ Translation
 - Portuguese: Felipe Alves
 - French Jean-Christophe [from Discord]
 
-# Oct-Dec 2021
+# Now
 - [ ] [Redesign](https://github.com/focus-launcher/focus-launcher-android/issues/41)
 
 # Sept 2021
